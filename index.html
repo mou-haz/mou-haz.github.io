@@ -1,10 +1,281 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>My Site</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DailyTracker</title>
+  <meta name="description" content="Official page, Privacy Policy, and Terms of Service for DailyTracker." />
   <meta name="google-site-verification" content="qVySEeZ38eTD_lGziwXU3tQ1EeW3O1F2hT90ErDZpb4" />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-alt: #0f172a;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.65;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    header h1 {
+      margin: 0 0 0.35rem;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    nav {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+
+    .nav-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.55rem 1rem;
+      font-size: 0.95rem;
+      cursor: pointer;
+      text-decoration: none;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .nav-btn:hover,
+    .nav-btn.active {
+      border-color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+    }
+
+    section {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    h2 {
+      margin-top: 0;
+      font-size: 1.5rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.6rem;
+    }
+
+    h3 {
+      margin-top: 1.5rem;
+      margin-bottom: 0.4rem;
+      font-size: 1.1rem;
+      color: var(--accent);
+    }
+
+    p, ul {
+      margin-top: 0.4rem;
+      color: var(--text);
+    }
+
+    ul {
+      padding-left: 1.25rem;
+    }
+
+    .meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+  </style>
 </head>
 <body>
-  <h1>Hello World</h1>
+  <div class="container">
+    <header>
+      <h1>DailyTracker</h1>
+      <p>[Short one-line description of your application or project]</p>
+    </header>
+
+    <nav aria-label="Page sections">
+      <button class="nav-btn active" type="button" data-section="overview">Overview</button>
+      <button class="nav-btn" type="button" data-section="privacy">Privacy Policy</button>
+      <button class="nav-btn" type="button" data-section="terms">Terms of Service</button>
+    </nav>
+
+    <section id="overview" class="active">
+      <h2>Overview</h2>
+      <p>
+        Welcome to <strong>DailyTracker</strong>. Use the navigation above to view
+        our <a href="#privacy" data-open-section="privacy">Privacy Policy</a> or
+        <a href="#terms" data-open-section="terms">Terms of Service</a>.
+      </p>
+      <p>
+        For support or inquiries, contact <a href="mailto:mouhamed.essa149@gmail.com">mouhamed.essa149@gmail.com</a>.
+      </p>
+    </section>
+
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <div class="meta">Last updated: December 14, 2026</div>
+
+      <p>
+        This Privacy Policy explains how <strong>DailyTracker</strong> ("we," "our," or "us")
+        handles information when you use our application or website.
+      </p>
+
+      <h3>1. Information We Collect</h3>
+      <ul>
+        <li><strong>Local / User Data:</strong> [Describe what data is stored locally on the user's device or in their own connected accounts, such as tasks, notes, or financial records, and note that you do not sell user data.]</li>
+        <li><strong>Third-Party Integrations:</strong> [If using OAuth/APIs such as Google Drive or external services, explain what scopes/data are accessed and that access is only used for features you initiate.]</li>
+        <li><strong>Technical / Diagnostic Data:</strong> [State whether crash logs, analytics, or telemetry are collected or if none are collected.]</li>
+      </ul>
+
+      <h3>2. How We Use Information</h3>
+      <p>
+        We use information solely to provide, maintain, and improve core application functionality requested by you.
+      </p>
+
+      <h3>3. Data Storage &amp; Security</h3>
+      <p>
+        [Explain where data resides—for example, locally on your machine or within services you authorize—and standard precautions taken.]
+      </p>
+
+      <h3>4. Your Choices &amp; Contact</h3>
+      <p>
+        You can revoke third-party permissions, delete local data, or contact us at
+        <a href="mailto:mouhamed.essa149@gmail.com">mouhamed.essa149@gmail.com</a> with privacy questions.
+      </p>
+    </section>
+
+    <section id="terms">
+      <h2>Terms of Service</h2>
+      <div class="meta">Last updated: December 14, 2026</div>
+
+      <p>
+        By accessing or using <strong>DailyTracker</strong>, you agree to these Terms of Service.
+      </p>
+
+      <h3>1. Acceptable Use</h3>
+      <p>
+        You agree to use the software and services lawfully and not to misuse, disrupt, or attempt unauthorized access
+        to related systems or APIs.
+      </p>
+
+      <h3>2. User Content &amp; Responsibility</h3>
+      <p>
+        You retain responsibility for the data, entries, and configurations you create or import using the application,
+        including maintaining backups of important records.
+      </p>
+
+      <h3>3. Disclaimer of Warranties</h3>
+      <p>
+        The software is provided on an <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis without
+        warranties of any kind, whether express or implied, including merchantability, fitness for a particular purpose,
+        or non-infringement. [If applicable, add a note that financial/productivity outputs are informational and not financial or legal advice.]
+      </p>
+
+      <h3>4. Limitation of Liability</h3>
+      <p>
+        To the maximum extent permitted by law, <strong>DailyTracker</strong> and its authors shall not be
+        liable for any indirect, incidental, special, consequential, or data-loss damages arising from your use of the software.
+      </p>
+
+      <h3>5. Changes &amp; Governing Law</h3>
+      <p>
+        We may update these terms from time to time; continued use after updates constitutes acceptance. These terms are
+        governed by the laws of <strong>Egypt</strong>.
+      </p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 [Your Name / Organization]</span>
+      <span>
+        <a href="#privacy" data-open-section="privacy">Privacy</a> &middot;
+        <a href="#terms" data-open-section="terms">Terms</a>
+      </span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll(".nav-btn");
+      const sections = document.querySelectorAll("section");
+
+      function showSection(id) {
+        const targetId = ["overview", "privacy", "terms"].includes(id) ? id : "overview";
+        sections.forEach((sec) => sec.classList.toggle("active", sec.id === targetId));
+        buttons.forEach((btn) => btn.classList.toggle("active", btn.dataset.section === targetId));
+      }
+
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          showSection(btn.dataset.section);
+          history.replaceState(null, "", "#" + btn.dataset.section);
+        });
+      });
+
+      document.querySelectorAll("[data-open-section]").forEach((link) => {
+        link.addEventListener("click", (e) => {
+          e.preventDefault();
+          const target = link.dataset.openSection;
+          showSection(target);
+          history.replaceState(null, "", "#" + target);
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+
+      const initialHash = window.location.hash.replace("#", "");
+      if (initialHash) {
+        showSection(initialHash);
+      }
+    })();
+  </script>
 </body>
 </html>
